@@ -1,3 +1,3 @@
 ## Desktop arcade with Raspberry Pi
 
-![Deskcade](https://github.com/oh2mp/deskcade/tree/master/photos/deskcade.jpg)
+![Deskcade](https://raw.githubusercontent.com/oh2mp/deskcade/master/photos/deskcade.jpg)
