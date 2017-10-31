@@ -1,3 +1,3 @@
 ## Desktop arcade with Raspberry Pi
 
-Hardware documentation will be here soon.
+![Deskcade](https://github.com/oh2mp/deskcade/photos/deskcade.jpg)
