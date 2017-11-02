@@ -1,7 +1,7 @@
 I already had a spare Raspberry Pi model B+ and I rescued an old 15" monitor from electronic waste stack at my ex 
 workplace. The exact model of the screen is ViewSonic VE510s that can do 1024x768 @ 60Hz. I had several bigger monitors but i wanted to make this machine compact.
 
-[![RasPi](thumb/raspi_inside.jpg)](photos/raspi_inside.jpg)[![RasPi](thumb/monitor_controls.jpg)](photos/monitor_controls.jpg)
+[![RasPi](thumb/raspi_inside.jpg)](photos/raspi_inside.jpg)[![Monitor controls](thumb/monitor_controls.jpg)](photos/monitor_controls.jpg)
 
 The Raspberry Pi was mounted to the side of the cabinet. In this image a network cable is visible but it was there only during configuration. It was nicer to adjust the configs etc. via ssh connection.
 
@@ -9,6 +9,8 @@ I unassembled the monitor and threw the plastic cover away. I mounted that contr
 
 ## Power
 
-The monitor has its own power, so it was "ready". The Raspberry Pi and HDMI-VGA-converter both need 5V and are powered via micro-USB connector. The led strip behind marquee and the speaker amplifier need 12V. Every geek has a collection of power supplies, so I took one 12V 2.5A power from my closet. I don't remember where is it from, but this is recycling anyway. 
+The monitor has its own power, so it was "ready". The led strip behind marquee and the speaker amplifier need 12V. Every geek has a collection of power supplies, so I took one 12V 2.5A power from my closet. I don't remember where is it from, but this is recycling anyway. 
 
-[![RasPi](thumb/power.jpg)](photos/power.jpg)
+I had bought cheap [buck converters](https://www.banggood.com/DC-DC-Boost-Buck-Adjustable-Step-Up-Step-Down-Automatic-Converter-XL6009-Module-p-1087346.html?p=6H24052869562201510Z) earlier, so I used one for dropping 12V to 5V. There are two short micro-USB cables soldered after that and wired to Raspberry Pi and HDMI-VGA converter which both are powered via micro-USB connector. The buck converter is adjusted to 5.1 volts. USB specification says that the voltage must be 5V ± 5% which means 4.75 – 5.25V.
+
+[![Power](thumb/power.jpg)](photos/power.jpg)[![Buck converter](thumb/buck.jpg)](photos/buck.jpg)
