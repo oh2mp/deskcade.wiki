@@ -1,1 +1,1 @@
-Rasberry Pi based mini arcade a.k.a. deskcade wiki
+Rasberry Pi based mini arcade a.k.a. deskcade
