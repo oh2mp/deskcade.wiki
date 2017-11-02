@@ -21,6 +21,6 @@ I had some old active PC speakers and decided to recycle them here. I unassemble
 [![Audio](thumb/audio.jpg)](photos/audio.jpg)
 
 In this image below is the marquee light. There are two about 30cm
-[led strips](https://www.banggood.com/5M-White-3528-SMD-LED-Strip-Light-Non-Waterproof-12V-DC-300-LED-p-77079.html?p=6H24052869562201510Z) ordered from China. 5 meter costs less than 3 euros and the strip can be cut about every 6 centimeters. The strips are put on a piece of plywood covered with aluminium tape. More about that on the cabinet page.
+[12V led strips](https://www.banggood.com/5M-White-3528-SMD-LED-Strip-Light-Non-Waterproof-12V-DC-300-LED-p-77079.html?p=6H24052869562201510Z). 5 meter costs less than 3 euros from China and the strip can be cut about every 6 centimeters. The strips are put on a piece of plywood covered with aluminium tape. More about that on the cabinet page.
 
 [![Light](thumb/ctrl_panel_and_light.jpg)](photos/ctrl_panel_and_light.jpg)
