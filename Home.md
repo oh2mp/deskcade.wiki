@@ -8,4 +8,4 @@ I have lived my teenage years in 1980's and because of that I have somehow speci
 
 I used a lot of recycled parts and materials in this project and tried to buy new material as little as possible. The main idea of this recycling was just getting use for materials and parts that I already had.
 
-[Next →](Cabinet)
+[Next &#8680;](Cabinet)
