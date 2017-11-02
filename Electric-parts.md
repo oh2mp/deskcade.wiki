@@ -19,3 +19,8 @@ I had bought cheap [buck converters](https://www.banggood.com/DC-DC-Boost-Buck-A
 I had some old active PC speakers and decided to recycle them here. I unassembled the one with the amplifier and threw the plastic case away. Old games had only mono sound, so there is only one speaker and Raspberry Pi is configured to mono sound. There is a hole with a protecting metal net under the speaker and a big hole in the bottom of the cabinet. Because there are about 10 millimeter thick rubber feet under every corner, the sound comes out well enough. The amplifier board is powered directly from the 12V power and the signal comes from the Raspberry Pi's 3.5mm jack.
 
 [![Audio](thumb/audio.jpg)](photos/audio.jpg)
+
+In this image below is the marquee light. There are two about 30cm
+[led strips](https://www.banggood.com/5M-White-3528-SMD-LED-Strip-Light-Non-Waterproof-12V-DC-300-LED-p-77079.html?p=6H24052869562201510Z) ordered from China. 5 meter costs less than 3 euros and the strip can be cut about every 6 centimeters. The strips are put on a piece of plywood covered with aluminium tape. More about that on the cabinet page.
+
+[![Light](thumb/ctrl_panel_and_light.jpg)](photos/ctrl_panel_and_light.jpg)
