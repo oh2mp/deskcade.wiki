@@ -4,4 +4,4 @@ Text to be here
 [![DigDug](thumb/digdug.jpg)](photos/digdug.jpg)
 [![Xevious](thumb/xevious.jpg)](photos/xevious.jpg)
 
-### [Code and configs](../../)
+### [Code and configs](../)
