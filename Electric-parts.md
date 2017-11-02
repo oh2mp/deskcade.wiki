@@ -24,3 +24,5 @@ In this image below is the marquee light. There are two about 30cm
 [12V led strips](https://www.banggood.com/5M-White-3528-SMD-LED-Strip-Light-Non-Waterproof-12V-DC-300-LED-p-77079.html?p=6H24052869562201510Z). 5 meter costs less than 3 euros from China and the strip can be cut about every 6 centimeters. The strips are put on a piece of plywood covered with aluminium tape. More about that on the cabinet page.
 
 [![Light](thumb/ctrl_panel_and_light.jpg)](photos/ctrl_panel_and_light.jpg)
+
+### [Next &#8680;](Software)
