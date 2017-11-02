@@ -7,7 +7,7 @@ The Raspberry Pi was mounted to the side of the cabinet. In this image a network
 
 I unassembled the monitor and threw the plastic cover away. I mounted that control panel on the side of the cabinet because it will be rarely used because the monitor remembers the settings. The video connection is made with a cheap but working HDMI to VGA converter.
 
-## Power
+### Powering the hardware
 
 The monitor has its own power, so it was "ready". The led strip behind marquee and the speaker amplifier need 12V. Every geek has a collection of power supplies, so I took one 12V 2.5A power from my closet. I don't remember where is it from, but this is recycling anyway. 
 
